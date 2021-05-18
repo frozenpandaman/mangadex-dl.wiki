@@ -1,41 +1,43 @@
-| Code | Language                |
-| ---- | ----------------------- |
-| `sa` | Arabic                  |
-| `bd` | Bengali                 |
-| `bg` | Bulgarian               |
-| `mm` | Burmese                 |
-| `ct` | Catalan                 |
-| `cn` | Chinese (Simple)        |
-| `hk` | Chinese (Traditional)   |
-| `cz` | Czech                   |
-| `dk` | Danish                  |
-| `nl` | Dutch                   |
-| `gb` | English                 |
-| `ph` | Filipino                |
-| `fi` | Finnish                 |
-| `fr` | French                  |
-| `de` | German                  |
-| `gr` | Greek                   |
-| `il` | Hebrew                  |
-| `hu` | Hungarian               |
-| `id` | Indonesian              |
-| `it` | Italian                 |
-| `jp` | Japanese                |
-| `kr` | Korean                  |
-| `lt` | Lithuanian              |
-| `my` | Malay                   |
-| `mn` | Mongolian               |
-| `ir` | Persian                 |
-| `pl` | Polish                  |
-| `br` | Portuguese (Brazil)     |
-| `pt` | Portuguese (Portugal)   |
-| `ro` | Romanian                |
-| `ru` | Russian                 |
-| `rs` | Serbo-Croatian          |
-| `es` | Spanish (Spain)         |
-| `mx` | Spanish (Latin America) |
-| `se` | Swedish                 |
-| `th` | Thai                    |
-| `tr` | Turkish                 |
-| `ua` | Ukrainian               |
-| `vn` | Vietnamese              |
+| Code    | Language                |
+| ------- | ----------------------- |
+| `ar`    | Arabic                  |
+| `bn`    | Bengali                 |
+| `bg`    | Bulgarian               |
+| `my`    | Burmese                 |
+| `ca`    | Catalan                 |
+| `zh`    | Chinese (Simp.)         |
+| `zh-hk` | Chinese (Trad.)         |
+| `cs`    | Czech                   |
+| `da`    | Danish                  |
+| `nl`    | Dutch                   |
+| `en`    | English                 |
+| `tl`    | Filipino                |
+| `fi`    | Finnish                 |
+| `fr`    | French                  |
+| `de`    | German                  |
+| `el`    | Greek                   |
+| `he`    | Hebrew                  |
+| `hi`    | Hindi                   |
+| `hu`    | Hungarian               |
+| `id`    | Indonesian              |
+| `it`    | Italian                 |
+| `ja`    | Japanese                |
+| `ko`    | Korean                  |
+| `lt`    | Lithuanian              |
+| `ms`    | Malay                   |
+| `mn`    | Mongolian               |
+| `no`    | Norwegian               |
+| `fa`    | Persian                 |
+| `pl`    | Polish                  |
+| `pt-br` | Portuguese (Brazil)     |
+| `pt`    | Portuguese (Portugal)   |
+| `ro`    | Romanian                |
+| `ru`    | Russian                 |
+| `sh`    | Serbo-Croatian          |
+| `es`    | Spanish (Spain)         |
+| `es-la` | Spanish (Latin America) |
+| `sv`    | Swedish                 |
+| `th`    | Thai                    |
+| `tr`    | Turkish                 |
+| `uk`    | Ukrainian               |
+| `vi`    | Vietnamese              |
